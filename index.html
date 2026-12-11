@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>di solutions</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="di solutions: consultoria TOTVS, engenharia de dados com Databricks, desenvolvimento de software e inteligência artificial.">
+<meta name="description" content="di solutions: consultoria TOTVS RM, engenharia de dados com Databricks, banco de dados, desenvolvimento de software e inteligência artificial.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -178,8 +178,9 @@ h2 {
 .sec-head p { color: var(--muted); margin: 0; max-width: 32em; }
 
 /* serviços */
-.services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
-.svc { background: var(--ink); padding: 40px 36px; display: flex; flex-direction: column; gap: 18px; transition: background .25s; min-width: 0; }
+.services { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.svc { grid-column: span 2; background: var(--ink); padding: 40px 36px; display: flex; flex-direction: column; gap: 18px; transition: background .25s; min-width: 0; }
+.svc:nth-child(n+4) { grid-column: span 3; }
 .svc:hover { background: var(--panel); }
 .svc-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .svc-icon {
@@ -260,9 +261,15 @@ footer .brand { font-size: 1.2rem; color: var(--text); }
   .process::before { display: none; }
   .diffs { grid-template-columns: 1fr; gap: 28px; }
   nav a:not(.cta-sm) { display: none; }
+  .services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .svc, .svc:nth-child(n+4) { grid-column: span 1; }
+  .svc:last-child { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
   .services { grid-template-columns: 1fr; }
+  .console-bar span.dot { display: none; }
+  .tabs { margin-left: 0; flex-wrap: wrap; }
+  .tab { padding: 4px 8px; }
   .svc { padding: 30px 22px; }
   .process { grid-template-columns: 1fr; }
   section.block, .contact { padding-block: 72px; }
@@ -294,9 +301,9 @@ footer .brand { font-size: 1.2rem; color: var(--text); }
     <canvas id="mesh" aria-hidden="true"></canvas>
     <div class="wrap">
       <div class="hero-copy">
-        <span class="eyebrow">TOTVS · Databricks · Software · IA</span>
-        <h1>Especialistas em <em>TOTVS</em>, <em>engenharia de dados</em>, <em>desenvolvimento de software</em> e <em>inteligência artificial</em>.</h1>
-        <p class="lead">Atuamos em quatro frentes independentes. Você contrata a consultoria TOTVS, um projeto de dados, o desenvolvimento de um sistema ou uma solução de IA, cada uma com especialistas dedicados e escopo próprio.</p>
+        <span class="eyebrow">TOTVS RM · Dados · Banco de dados · Software · IA</span>
+        <h1>Tecnologia com <em>especialistas</em> em cada frente.</h1>
+        <p class="lead">Consultoria TOTVS RM, engenharia de dados, banco de dados, desenvolvimento de software e inteligência artificial. São cinco frentes independentes: você contrata só a que precisa, com especialistas dedicados e escopo próprio.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#contato">Agendar uma conversa
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -311,18 +318,20 @@ footer .brand { font-size: 1.2rem; color: var(--text); }
           <div class="tabs" role="tablist" aria-label="Exemplos por área">
             <button class="tab" type="button" role="tab" id="tab-totvs" aria-selected="true" aria-controls="pane-totvs">totvs</button>
             <button class="tab" type="button" role="tab" id="tab-dados" aria-selected="false" aria-controls="pane-dados">dados</button>
+            <button class="tab" type="button" role="tab" id="tab-banco" aria-selected="false" aria-controls="pane-banco">banco</button>
             <button class="tab" type="button" role="tab" id="tab-software" aria-selected="false" aria-controls="pane-software">software</button>
             <button class="tab" type="button" role="tab" id="tab-ia" aria-selected="false" aria-controls="pane-ia">ia</button>
           </div>
         </div>
         <div class="console-body">
           <div class="pane" id="pane-totvs" role="tabpanel" aria-labelledby="tab-totvs">
-            <div class="cmd"><span class="p">$</span> advpl compile MT410TOK.prw <span class="flag">--env</span> homolog</div>
-            <div class="step"><span class="st"></span><span class="stage">compile</span><span class="obj">MT410TOK.prw · ponto de entrada</span><span class="res">ok</span></div>
-            <div class="step"><span class="st"></span><span class="stage">rpo</span><span class="obj">repositório homolog</span><span class="res">atualizado</span></div>
-            <div class="step"><span class="st"></span><span class="stage">teste</span><span class="obj">MATA410 · pedido de venda</span><span class="res">validado</span></div>
-            <div class="step"><span class="st"></span><span class="stage">deploy</span><span class="obj">ambiente produção</span><span class="res">agendado 22h</span></div>
-            <div class="flow"><b>Protheus</b><b>RM</b><b>Datasul</b><b>WinThor</b></div>
+            <div class="cmd"><span class="p">$</span> rm publicar pacote <span class="flag">--coligada</span> 1 <span class="flag">--env</span> homolog</div>
+            <div class="step"><span class="st"></span><span class="stage">integra</span><span class="obj">API REST · webservice TBC</span><span class="res">ok</span></div>
+            <div class="step"><span class="st"></span><span class="stage">custom</span><span class="obj">processo customizado · aprovação</span><span class="res">ativo</span></div>
+            <div class="step"><span class="st"></span><span class="stage">meta</span><span class="obj">metadados · campos e telas</span><span class="res">publicados</span></div>
+            <div class="step"><span class="st"></span><span class="stage">fórmula</span><span class="obj">fórmula visual · horas extras</span><span class="res">validada</span></div>
+            <div class="step"><span class="st"></span><span class="stage">bi</span><span class="obj">RM Reports · painel gerencial</span><span class="res">gerado</span></div>
+            <div class="flow"><b>Integrações</b><b>Customizações</b><b>BI e relatórios</b><b>Metadados</b><b>Fórmulas visuais</b></div>
           </div>
           <div class="pane" id="pane-dados" role="tabpanel" aria-labelledby="tab-dados" hidden>
             <div class="cmd"><span class="p">$</span> databricks bundle run vendas_lakehouse</div>
@@ -331,6 +340,14 @@ footer .brand { font-size: 1.2rem; color: var(--text); }
             <div class="step"><span class="st"></span><span class="stage">silver</span><span class="obj">clean.vendas_itens</span><span class="res">dedup ok</span></div>
             <div class="step"><span class="st"></span><span class="stage">gold</span><span class="obj">fato_vendas_diarias</span><span class="res">publicado</span></div>
             <div class="flow"><b>Spark</b><b>Delta Lake</b><b>Unity Catalog</b><b>Workflows</b></div>
+          </div>
+          <div class="pane" id="pane-banco" role="tabpanel" aria-labelledby="tab-banco" hidden>
+            <div class="cmd"><span class="p">$</span> db diagnostico <span class="flag">--server</span> sqlserver-prod</div>
+            <div class="step"><span class="st"></span><span class="stage">análise</span><span class="obj">10 consultas mais lentas</span><span class="res">ok</span></div>
+            <div class="step"><span class="st"></span><span class="stage">índice</span><span class="obj">IX_Pedidos_Data · criado</span><span class="res">-82% tempo</span></div>
+            <div class="step"><span class="st"></span><span class="stage">backup</span><span class="obj">full diário + log a cada 15 min</span><span class="res">ativo</span></div>
+            <div class="step"><span class="st"></span><span class="stage">réplica</span><span class="obj">Always On · secundário</span><span class="res">sincronizado</span></div>
+            <div class="flow"><b>SQL Server</b><b>Oracle</b><b>PostgreSQL</b><b>MongoDB</b></div>
           </div>
           <div class="pane" id="pane-software" role="tabpanel" aria-labelledby="tab-software" hidden>
             <div class="cmd"><span class="p">$</span> sam deploy <span class="flag">--stack</span> integracao-pedidos</div>
@@ -369,15 +386,16 @@ footer .brand { font-size: 1.2rem; color: var(--text); }
             <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 9h18M8 13h4M8 16h7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
             <span class="svc-tag">ERP</span>
           </div>
-          <h3>Consultoria TOTVS</h3>
-          <p>Implantação, evolução e suporte do seu ERP, com foco em processo e aderência à operação.</p>
+          <h3>Consultoria TOTVS RM</h3>
+          <p>Especialistas na linha RM, para o sistema acompanhar a operação da sua empresa.</p>
           <ul>
-            <li>Parametrização e revisão de processos</li>
-            <li>Customizações em ADVPL e TLPP</li>
-            <li>Integrações via API REST e webservices</li>
-            <li>Relatórios gerenciais e fiscais</li>
+            <li>Integrações via API REST e webservices TBC</li>
+            <li>Customizações e processos sob medida</li>
+            <li>BI e relatórios gerenciais</li>
+            <li>Metadados: campos, telas e consultas</li>
+            <li>Fórmulas visuais e automação de rotinas</li>
           </ul>
-          <div class="spec">Protheus · RM · Datasul · WinThor</div>
+          <div class="spec">TOTVS Linha RM</div>
         </article>
 
         <article class="svc">
@@ -394,6 +412,22 @@ footer .brand { font-size: 1.2rem; color: var(--text); }
             <li>Modelos analíticos prontos para BI</li>
           </ul>
           <div class="spec">Spark · Delta Lake · Workflows · SQL Warehouse</div>
+        </article>
+
+        <article class="svc">
+          <div class="svc-top">
+            <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="2.5" stroke="currentColor" stroke-width="1.6"/><path d="M4 5.5v6.5c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5.5M4 12v6.5c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V12" stroke="currentColor" stroke-width="1.6"/></svg></div>
+            <span class="svc-tag">Banco de dados</span>
+          </div>
+          <h3>Consultoria em banco de dados</h3>
+          <p>Bancos rápidos, seguros e disponíveis, em ambientes relacionais e NoSQL.</p>
+          <ul>
+            <li>Diagnóstico e ajuste de performance</li>
+            <li>Modelagem, consultas e procedures</li>
+            <li>Migração entre bancos e para a nuvem</li>
+            <li>Backup, alta disponibilidade e monitoramento</li>
+          </ul>
+          <div class="spec">SQL Server · Oracle · MySQL · PostgreSQL · MongoDB · Cassandra · DynamoDB</div>
         </article>
 
         <article class="svc">
@@ -435,13 +469,18 @@ footer .brand { font-size: 1.2rem; color: var(--text); }
     <div class="wrap">
       <span class="stack-label">Tecnologias com que trabalhamos</span>
       <div class="chips">
-        <span class="chip hl">TOTVS</span>
+        <span class="chip hl">TOTVS RM</span>
         <span class="chip hl">Databricks</span>
         <span class="chip">Apache Spark</span>
         <span class="chip">Delta Lake</span>
         <span class="chip">Python</span>
         <span class="chip">SQL Server</span>
         <span class="chip">Oracle</span>
+        <span class="chip">MySQL</span>
+        <span class="chip">PostgreSQL</span>
+        <span class="chip">MongoDB</span>
+        <span class="chip">Cassandra</span>
+        <span class="chip">DynamoDB</span>
         <span class="chip">.NET</span>
         <span class="chip">AWS</span>
         <span class="chip">Azure</span>
@@ -496,7 +535,7 @@ footer .brand { font-size: 1.2rem; color: var(--text); }
       <div class="diffs">
         <div class="diff">
           <h3>Especialista em cada frente</h3>
-          <p>Quem atende o seu TOTVS vive TOTVS. Quem cuida dos seus dados vive Databricks. Quem escreve o seu sistema vive código. Quem constrói a sua IA vive IA.</p>
+          <p>Cada frente tem gente que vive aquele assunto no dia a dia: TOTVS RM, Databricks, bancos de dados, código e IA.</p>
         </div>
         <div class="diff">
           <h3>Escopo claro, proposta separada</h3>
@@ -519,16 +558,12 @@ footer .brand { font-size: 1.2rem; color: var(--text); }
       </div>
       <div class="channels">
         <div class="channel">
-          <div><div class="k">E-mail</div><div class="v" id="v-email">contato@disolutions.com.br</div></div>
+          <div><div class="k">E-mail</div><div class="v" id="v-email">comercial@disolutions.com.br</div></div>
           <button class="copy" type="button" data-target="v-email">copiar</button>
         </div>
         <div class="channel">
           <div><div class="k">WhatsApp</div><div class="v" id="v-zap">+55 (00) 00000-0000</div></div>
           <button class="copy" type="button" data-target="v-zap">copiar</button>
-        </div>
-        <div class="channel">
-          <div><div class="k">LinkedIn</div><div class="v" id="v-in">linkedin.com/company/disolutions</div></div>
-          <button class="copy" type="button" data-target="v-in">copiar</button>
         </div>
       </div>
     </div>
@@ -538,7 +573,7 @@ footer .brand { font-size: 1.2rem; color: var(--text); }
 <footer>
   <div class="wrap">
     <span class="brand">d<span class="i">i</span>solutions</span>
-    <span>Consultoria TOTVS · Databricks · Software · IA</span>
+    <span>TOTVS RM · Dados · Banco de dados · Software · IA</span>
     <span>© <span id="ano">2026</span> di solutions</span>
   </div>
 </footer>
