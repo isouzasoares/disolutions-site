@@ -244,6 +244,8 @@ h2 {
 .channel > div { min-width: 0; }
 .channel .k { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
 .channel .v { font-family: var(--display); font-size: 1.05rem; user-select: all; overflow-wrap: anywhere; }
+.channel .v a { text-decoration: none; }
+.channel .v a:hover { color: var(--blue-soft); }
 .copy {
   font-family: var(--mono); font-size: 0.76rem; color: var(--blue-soft); background: transparent;
   border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; cursor: pointer; flex: 0 0 auto;
@@ -562,7 +564,7 @@ footer .brand { font-size: 1.2rem; color: var(--text); }
           <button class="copy" type="button" data-target="v-email">copiar</button>
         </div>
         <div class="channel">
-          <div><div class="k">WhatsApp</div><div class="v" id="v-zap">+55 (00) 00000-0000</div></div>
+          <div><div class="k">WhatsApp</div><div class="v" id="v-zap"><a href="https://wa.me/5531999057954" target="_blank" rel="noopener">+55 (31) 99905-7954</a></div></div>
           <button class="copy" type="button" data-target="v-zap">copiar</button>
         </div>
       </div>
